@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "nullarbor-bunda-karri-terrain",
+  "domain": "biosphere",
+  "asset_kind": "terrain",
+  "work_packet": "TW-10",
+  "biome_id": "nullarbor-bunda-karri-coast",
+  "entity_iri": "https://ecopunk.org/entity/landscape/nullarbor-bunda-karri-terrain",
+  "entry_source": "source/nullarbor-bunda-karri-terrain.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
