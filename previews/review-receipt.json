@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 43584,
-    "path": "\\\\?\\C:\\github\\eco-intent\\nullarbor-bunda-karri-terrain\\dist\\nullarbor-bunda-karri-terrain.10d",
+    "path": "\\/?/<workspace>/eco-intent\\nullarbor-bunda-karri-terrain/dist\\nullarbor-bunda-karri-terrain.10d",
     "sha256": "bdf4199bee61455dcd31c1a5a814cb72bdf3ec0ebdf48528713c097b35e7eefe"
   },
   "textures": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/landscape/nullarbor-bunda-karri-terrain",
+  "@id": "https://ns.civics.au/ecopunk/entity/landscape/nullarbor-bunda-karri-terrain",
   "slug": "nullarbor-bunda-karri-terrain",
   "title": "Nullarbor, Bunda Cliff and Karri-Coast Terrain",
   "source_repo": "eco-intent",
